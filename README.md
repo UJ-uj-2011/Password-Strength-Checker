@@ -1,8 +1,6 @@
 # Password-Strength-Checker
 My first Python cybersecurity portfolio project.
 
-# Password Strength Checker
-
 ## Overview
 A beginner Python project that evaluates password characteristics and provides a simple strength score.
 
