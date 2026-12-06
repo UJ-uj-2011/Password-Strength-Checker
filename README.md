@@ -1,24 +1,28 @@
-# Password-Strength-Checker
+**Password-Strength-Checker**
 My first Python cybersecurity portfolio project.
 
-## Overview
+**Overview**
 A beginner Python project that evaluates password characteristics and provides a simple strength score.
 
-## Features
+**Features**
 - Checks password length.
 - Detects uppercase letters.
 - Detects lowercase letters.
 - Detects numbers.
-- Detects special characters.
+- Detects special characters(excluding spaces).
 - Calculates a strength score out of 5.
 - Classifies passwords as Weak, Medium or Strong.
 - Saves results to a text file.
 
-## Technologies Used
+**Technologies Used**
 - Python
 - PyCharm
 
-## What I Learned
+**Learning Resources**
+- ChatGPT
+- Udemy
+
+**What I Learned**
 - Variables and data types.
 - For loops.
 - Conditional statements.
@@ -26,11 +30,11 @@ A beginner Python project that evaluates password characteristics and provides a
 - String methods.
 - File handling.
 
-## Future Improvements
+**Future Improvements**
 - Improve password-strength evaluation.
 - Add input validation.
 - Introduce functions to organise the code.
 - Develop a more advanced password analysis system.
 
-## Disclaimer
-This is an educational project. Its scoring system is simplified and should not be treated as a guarantee of password security.
+**Disclaimer**
+This is an educational project. Its scoring system is simplified and inaccurate so should not be treated as a guarantee of password security.
